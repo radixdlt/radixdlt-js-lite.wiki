@@ -6,8 +6,8 @@ We can send a message through the `Messaging` module, we just need to provide a 
 const messaging = connection.getMessaging();
 messaging.sendMessage('9egHejbV2z1p1Luy2mER4BXsaHbyM67LdaLrUoJ9YSFRGCw1XPC', 'Test message')
   .subscribe(
-    response => console.log(`Your message was succesfully submitted: ${response}`),
-    error => console.log(`Sorry, something went wrong: ${error}`)
+    response => console.log(`Your message was succesfully submitted: ${JSON.stringify(response)}`),
+    error => console.log(`Sorry, something went wrong: ${JSON.stringify(error)}`)
   );
 ```
 
@@ -30,8 +30,8 @@ messaging.sendApplicationMessage(
   'testPayload',
   true
 ).subscribe(
-  response => console.log(`Your application message was succesfully submitted: ${response}`),
-  error => console.log(`Sorry, something went wrong: ${error}`)
+  response => console.log(`Your application message was succesfully submitted: ${JSON.stringify(response)}`),
+  error => console.log(`Sorry, something went wrong: ${JSON.stringify(error)}`)
 );
 ```
 
