@@ -48,7 +48,7 @@ registerApp(name, description, permissions)
     ...
   })
   .catch(error => {
-    console.log(`Error while registering your app: ${error}`);
+    console.log(`Error while registering your app: ${JSON.stringify(error)}`);
   });
 ```
 
@@ -64,7 +64,7 @@ connectApp(token)
     ...
   })
   .catch(error => {
-    console.log(`Error while re-using a token: ${error}`);
+    console.log(`Error while re-using a token: ${JSON.stringify(error)}`);
   });
 ```
 
