@@ -18,5 +18,5 @@ Welcome to the `radixdlt-js-lite` wiki!
 
 ## Demos
 
-- Skeleton - [github](https://github.com/radixdlt/radixdlt-js-lite-sleketon).
+- Skeleton - [github](https://github.com/radixdlt/radixdlt-js-lite-skeleton).
 - Rock-paper-scissors - [github](https://github.com/radixdlt/radixdlt-js-lite-rps) - [live](https://radixdlt.github.io/radixdlt-js-lite-rps/#/)
