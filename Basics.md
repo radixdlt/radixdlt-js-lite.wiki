@@ -35,9 +35,9 @@ const description = 'Takes all your money, I don\'t even know why you would acce
 const permissions = [
   'address',
   'balance',
-  'send_transaction',
-  'send_message',
-  'send_application_message',
+  'send_transactions',
+  'send_messages',
+  'send_application_messages',
   'transactions',
   'messages',
   'application_messages'
