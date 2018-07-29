@@ -27,6 +27,12 @@ Import the main functions to your project:
 import { registerApp, connectApp } from ‘radixdlt-js-lite’;
 ```
 
+Or in node:
+
+```
+const { registerApp, connectApp } = require('radixdlt-js-lite');
+```
+
 Register your App and accept the petition on the desktop wallet:
 
 ```
