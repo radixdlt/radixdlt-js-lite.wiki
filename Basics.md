@@ -23,19 +23,19 @@ $ yarn add radixdlt-js-lite
 
 Import the main functions to your project:
 
-```
+```javascript
 import { registerApp, connectApp } from ‘radixdlt-js-lite’;
 ```
 
 Or in node:
 
-```
+```javascript
 const { registerApp, connectApp } = require('radixdlt-js-lite');
 ```
 
 Register your App and accept the petition on the desktop wallet:
 
-```
+```javascript
 const name = 'Cashgrab';
 const description = 'Takes all your money, I don\'t even know why you would accept this';
 const permissions = [
@@ -64,7 +64,7 @@ registerApp(name, description, permissions)
 
 To re-connect again with a valid token that hasn't expired yet:
 
-```
+```javascript
 connectApp(token)
   .then(connection => {
     ...
@@ -78,7 +78,7 @@ connectApp(token)
 
 To get your wallet address:
 
-```
+```javascript
 connection.getAddress.subscribe(address => console.log(address));
 ```
 
@@ -86,7 +86,7 @@ connection.getAddress.subscribe(address => console.log(address));
 
 Get an instance of the `Wallet` module and subscribe to the `getBalance` method:
 
-```
+```javascript
 const wallet = connection.getWallet();
 wallet.getBalance().subscribe(balance => console.log(balance));
 ```
